@@ -1,0 +1,17 @@
+[
+    {
+        "Title": "Clean Code",
+        "Author": "Robert C. Martin",
+        "Year": 2008
+    },
+    {
+        "Title": "Design Patterns",
+        "Author": "Erich Gamma",
+        "Year": 1994
+    },
+    {
+        "Title": "The Pragmatic Programmer",
+        "Author": "Andrew Hunt",
+        "Year": 1999
+    }
+]
